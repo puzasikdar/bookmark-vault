@@ -95,3 +95,7 @@ Delete a bookmark
 Notes
 
 This project is configured for local development. The frontend and backend must both be running to use the application.
+
+## Screenshots
+
+![Bookmark Vault](bookmark-vault.png)
